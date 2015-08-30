@@ -8,6 +8,34 @@ At first we tried to implement this at the very beggining of the program - where
 ## Second Try 
 Eventually the most efficient improvement eas gained by changing the AllC_seed method as follows:
 
+###Original code
+
+###Improved code
+ 	Vector<Clique> allC_seed(Clique edge, int min_size, int max_size) {    
+    		Vector<Clique> ans = new Vector<Clique>();    
+    		ans.add(edge);    
+    		int i = 0;    
+    		// int size = 2;    
+    		while (ans.size() > i) {    
+    			Clique curr = ans.elementAt(i);    
+    			//if (min_size < curr.size() + curr.commonNi().size()) {//our Speedup    
+    				if (curr.size() < max_size) {    
+    					VertexSet Ni = curr.commonNi();    
+    					//if (curr.size() + Ni.size() < min_size) {    
+    					//} else {    
+    						for (int a = 0; a < Ni.size(); a++) {    
+    							Clique c = new Clique(curr, Ni.at(a));    
+    							ans.add(c);   
+    						}   
+    					}   
+     			//	}   
+    	 		 else {   
+    				i = ans.size();} // speedup trick   
+    			//} End our Speedup   
+    				i++;   
+        		}   
+     		return ans;   
+        	}  
 #Distributed Computing Framework
 
 ![Layout](https://sites.google.com/site/dovach/home/%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%A9%D7%9D.png)
