@@ -40,7 +40,7 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
   
 
 
-#Distributed Computing Framework
+####Distributed Computing Framework
 
 ![Layout](https://sites.google.com/site/dovach/home/%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%A9%D7%9D.png)
 
@@ -52,6 +52,6 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 6.Host Computer recives the data and updates the length of max clique.  
 7.Host Computer manages the edges that wasn't already send such that he avoid to send cliques that definitely shorter then max clique.  
 
-#Unit Tests
+####Unit Tests
 
 
