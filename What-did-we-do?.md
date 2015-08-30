@@ -15,7 +15,7 @@ At first we tried to implement this at the very beggining of the program - where
 4.Each of computers calculates the length of maximal clique from an edge that was sent to him.  
 5.Each of the computers send back the length of max clique that he found.  
 6.Host Computer recives the data and updates the length of max clique.  
-7.Host Computer manages the edges that wasn't already send such that he avoid to send qliques that definitely shorter then max clique.  
+7.Host Computer manages the edges that wasn't already send such that he avoid to send cliques that definitely shorter then max clique.  
 
 #Unit Tests
 
