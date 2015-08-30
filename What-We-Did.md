@@ -54,7 +54,11 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
     				i++;   
         		}   
      		return ans;   
-        	}  
+        	}
+  
+Profiler Results:
+![0.75,6,10]
+(https://sites.google.com/site/dovach/home/Telemetry_benchmark6_10_075.png)
 
 #Distributed Computing Framework
 
