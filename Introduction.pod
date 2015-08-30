@@ -6,6 +6,10 @@ This project deals with Dr. Boaz Ben Moshe's API which calculates graph cliques 
 
 We tried to increase performance of the code in order to make the API more efficient.
 
+=head4 Distributed Computing
+
+We tried to increase performance of the code in order to make the API more efficient.
+
 =head4 Unit Testing
 
 As described below some Unit-Tests were also implemented for the basic functions in the program's classes.
