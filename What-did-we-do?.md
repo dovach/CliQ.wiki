@@ -9,7 +9,7 @@ At first we tried to implement this at the very beggining of the program - where
 
 ![Layout](https://sites.google.com/site/dovach/home/%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%A9%D7%9D.png)
 
-1.Host Computer get a graph as imput data. 
+1.Host Computer get a graph as imput data.  
 2.Calculates minimal cliques (edges of the graph).  
 3.Host Computer sends calculated edges to Array of computers.  
 4.Each of computers calculates the length of maximal clique from an edge that was sent to him.  
