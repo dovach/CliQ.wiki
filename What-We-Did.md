@@ -56,9 +56,23 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
      		return ans;   
         	}
   
-Profiler Results:
+##Profiler Results:
+
+###Benchmark: TH=0.75, Min=6, Max=10
+####Original code:
 ![0.75,6,10]
 (https://sites.google.com/site/dovach/home/Telemetry_benchmark6_10_075.png)
+####Improved code:
+![0.75,6,10]
+(https://sites.google.com/site/dovach/home/Telemetry1_benchmark6_10_075.png)
+
+###Benchmark: TH=0.75, Min=10, Max=20
+####Original code:
+![0.75,10,20]
+(https://sites.google.com/site/dovach/home/Telemetry_benchmark10_20_075.png)
+####Improved code:
+![0.75,10,20]
+(https://sites.google.com/site/dovach/home/Telemetry1_benchmark10_20_075.png)
 
 #Distributed Computing Framework
 
