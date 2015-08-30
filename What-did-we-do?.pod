@@ -7,10 +7,13 @@ So, we tried to save time by leaving-out vertices that have less neighbors then 
 At first we tried to implement this at the very beggining of the program - where the file is processed into a graph, but this required significant changes and seemed to lose a lot (all vertices with less then the minimal size were not inserted into the graph) and gain very little efficiency' if at all.
 ## Second Try 
 Eventually the most efficient improvement eas gained by changing the AllC_seed method as follows:
+
 B<Original code>
 
 B<Improved code>
-    	Vector<Clique> allC_seed(Clique edge, int min_size, int max_size) {
+
+#+BEGIN_EXAMPLE
+  	Vector<Clique> allC_seed(Clique edge, int min_size, int max_size) {
     		Vector<Clique> ans = new Vector<Clique>();
     		ans.add(edge);
     		int i = 0;
@@ -32,12 +35,10 @@ B<Improved code>
     				i = ans.size();} // speedup trick
     			//} End our Speedup
     				i++;
-    
-    		}
+        		}
      		return ans;
-    
-    	}
-
+        	}
+#+END_EXAMPLE
 ![Improved code at 0.75 threshold and clique size between 6 and 10]
 (https://sites.google.com/site/dovach/home/Telemetry1_benchmark6_10_075.png)
 
