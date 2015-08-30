@@ -42,7 +42,7 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 (https://sites.google.com/site/dovach/home/Telemetry_benchmark10_20_075.png)
 
 ![Improved code at 0.75 threshold and clique size between 10 and 20]
-(https://sites.google.com/site/dovach/home/Telemetry_benchmark10_20_075.png)
+(https://sites.google.com/site/dovach/home/Telemetry1_benchmark10_20_075.png)
 
 ![Original code at 0.75 threshold and clique size between 6 and 10]
 (https://sites.google.com/site/dovach/home/Telemetry_benchmark6_10_075.png)
