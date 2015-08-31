@@ -8,7 +8,7 @@ We tried to increase performance of the code in order to make the API more effic
 
 =head4 Distributed Computing
 
-Having being asked to design and describe a parralel-computing implementation of the Cliq solution we added an illustration and basic explanation of this process.
+Having been asked to design and describe a parralel-computing implementation of the Cliq solution we added an illustration and basic explanation of this process.
 
 =head4 Unit Testing
 
