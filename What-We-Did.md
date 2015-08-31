@@ -37,20 +37,15 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
     		// int size = 2;    
     		while (ans.size() > i) {    
     			Clique curr = ans.elementAt(i);    
-    			//if (min_size < curr.size() + curr.commonNi().size()) {//our Speedup    
     				if (curr.size() < max_size) {    
-    					VertexSet Ni = curr.commonNi();    
-    					//if (curr.size() + Ni.size() < min_size) {    
-    					//} else {    
+    					VertexSet Ni = curr.commonNi();     
     						for (int a = 0; a < Ni.size(); a++) {    
     							Clique c = new Clique(curr, Ni.at(a));    
     							ans.add(c);   
     						}   
     					}   
-     			//	}   
     	 		 else {   
     				i = ans.size();} // speedup trick   
-    			//} End our Speedup   
     				i++;   
         		}   
      		return ans;   
