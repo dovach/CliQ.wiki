@@ -104,6 +104,43 @@ At this benchmark the performance has been improved dramatically. Tests showed e
 ![0.7,17,20]
 (https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/FAST%20MEM.png)
 
+#Max Clique Size
+ Also required, a method for returning the size of the largest clique has been created.
+This method return an int, but when used with the existing allC_seed method - can return all of the Graph's maximal-size cliques .
+
+	private int maxCliqueSizeByEdge(Clique edge) {  
+		Stack<Clique> ans = new Stack<Clique>();  
+        ans.push(edge);  
+        int maxSize = 2;  
+        while (!ans.isEmpty()) {  
+            Clique curr = ans.pop();  
+            if (maxSize < curr.size()) {  
+                maxSize = curr.size();  
+            }  
+            if (maxSize < curr.size() + curr.commonNi().size()) {  
+                VertexSet Ni = curr.commonNi();  
+                for (int a = 0; a < Ni.size(); a++) {  
+                    Clique c = new Clique(curr, Ni.at(a));  
+                    ans.push(c);  
+                }  
+            }  
+        }  
+        return maxSize;  
+		}   
+	public int maxCliqueSize(){  
+        int ans = 2;  
+        int tmpSize=2;  
+        Clique.init(this);  
+        Vector<VertexSet> C0 = allEdges(); // all edges all cliques of size 2/  
+        int len = C0.size();  
+        for(VertexSet v : C0){  
+            Clique edge = new Clique(v.at(0), v.at(1));  
+            tmpSize = maxCliqueSizeByEdge(edge);  
+            if (ans<tmpSize) ans=tmpSize;  
+        }  
+        return ans;  
+	}  
+
 #Distributed Computing Framework
 
 ![Layout](https://sites.google.com/site/dovach/home/%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%A9%D7%9D.png)
