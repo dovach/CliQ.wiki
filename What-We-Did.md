@@ -110,9 +110,12 @@ At this benchmark the performance has been improved dramatically. Tests showed e
 
 1.Host Computer get a graph as imput data.  
 2.Calculates minimal cliques (edges of the graph).  
-3.Host Computer sends calculated edges to Array of computers.  
-4.Each of computers calculates the length of maximal clique from an edge that was sent to him.  
-5.Each of the computers send back the length of max clique that he found.  
-6.Host Computer recives the data and updates the length of max clique.  
-7.Host Computer manages the edges that wasn't already send such that he avoid to send cliques that definitely shorter then max clique.  
+3.Host Computer sends calculated edges and the length of maximal clique that already
+have been found to Array of computers 
+(Note: at the first time the length will be 2)
+(Optional: Host computer can send array of edges each time it may increase the performance).  
+4.Each of computers calculates the length of maximal clique from a given edge.
+5.Computers send back the length of max clique that was found.  
+6.Host Computer receives the data and updates the length of max clique if there was a clique that bigger
+then maximal clique it updates maximal clique variable.  
 
