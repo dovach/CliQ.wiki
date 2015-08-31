@@ -52,8 +52,13 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
         	}
   
 ##Profiler Results:
+We used two profilers:
+Linux Profiler (for first two benchmarks)
+NetBeans Profiler (for third benchmark)
 
 ###Benchmark: TH=0.75, Min=6, Max=10
+Very little changes, if any.
+
 ####Original code:
 ![0.75,6,10]
 (https://sites.google.com/site/dovach/home/Telemetry_benchmark6_10_075.png)
@@ -62,6 +67,8 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 (https://sites.google.com/site/dovach/home/Telemetry1_benchmark6_10_075.png)
 
 ###Benchmark: TH=0.75, Min=10, Max=20
+Small changes can already be seen.
+
 ####Original code:
 ![0.75,10,20]
 (https://sites.google.com/site/dovach/home/Telemetry_benchmark10_20_075.png)
@@ -70,6 +77,8 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 (https://sites.google.com/site/dovach/home/Telemetry1_benchmark10_20_075.png)
 
 ###Benchmark: TH=0.7, Min=17, Max=20
+At this benchmark the performance has been improved dramatically. Tests showed even more impressive results with even higher clique-size values but these cannot be measured since the slower code takes too much time and resources to be profiled.
+
 ####Original code:
 ![0.7,17,20]
 (https://sites.google.com/site/dovach/cliqpic/SLOW%20CALL%20TREE.png)
@@ -107,4 +116,3 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 6.Host Computer recives the data and updates the length of max clique.  
 7.Host Computer manages the edges that wasn't already send such that he avoid to send cliques that definitely shorter then max clique.  
 
-#Unit Tests
