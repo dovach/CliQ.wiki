@@ -6,10 +6,14 @@ This project deals with Dr. Boaz Ben Moshe's API which calculates graph cliques 
 
 We tried to increase performance of the code in order to make the API more efficient.
 
+=head4 Maximal Clique Size
+
+The code was improved by adding a method to calculate the maximal clique size.
+
 =head4 Distributed Computing
 
 Having been asked to design and describe a parralel-computing implementation of the Cliq solution we added an illustration and basic explanation of this process.
 
 =head4 Unit Testing
 
-As described below some Unit-Tests were also implemented for the basic functions in the program's classes.
+Some Unit-Tests were also implemented for the basic functions in the program's classes.
