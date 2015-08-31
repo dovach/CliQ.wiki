@@ -93,6 +93,12 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 ####Improved code:
 ![0.7,17,20]
 (https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/FAST%20TELEMETRY.png)
+####Original code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/SLOW%20MEM.png)
+####Improved code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/FAST%20MEM.png)
 
 #Distributed Computing Framework
 
