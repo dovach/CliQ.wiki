@@ -74,6 +74,26 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
 ![0.75,10,20]
 (https://sites.google.com/site/dovach/home/Telemetry1_benchmark10_20_075.png)
 
+###Benchmark: TH=0.7, Min=17, Max=20
+####Original code:
+![0.7,17,20]
+(https://sites.google.com/site/dovach/cliqpic/SLOW%20CALL%20TREE.png)
+####Improved code:
+![0.7,17,20]
+(https://sites.google.com/site/dovach/cliqpic/FAST%20CALL%20TREE.png)
+####Original code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/SLOW%20THREADS.png)
+####Improved code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/FAST%20THREADS.png)
+####Original code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/SLOW%20TELEMETRY.png)
+####Improved code:
+![0.7,17,20]
+(https://17c64c10-a-62cb3a1a-s-sites.googlegroups.com/site/dovach/cliqpic/FAST%20TELEMETRY.png)
+
 #Distributed Computing Framework
 
 ![Layout](https://sites.google.com/site/dovach/home/%D7%AA%D7%9E%D7%95%D7%A0%D7%94%20%D7%9C%D7%9C%D7%90%20%D7%A9%D7%9D.png)
