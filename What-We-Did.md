@@ -52,9 +52,9 @@ Eventually the most efficient improvement eas gained by changing the AllC_seed m
         	}
   
 ##Profiler Results:
-We used two profilers:
-Linux Profiler (for first two benchmarks)
-NetBeans Profiler (for third benchmark)
+We used two similar NetBeans profilers:
+Linux NetBeans Profiler (for first two benchmarks)  
+Windows NetBeans Profiler (for third benchmark)
 
 ###Benchmark: TH=0.75, Min=6, Max=10
 Very little changes, if any.
@@ -118,4 +118,3 @@ have been found to Array of computers
 5.Computers send back the length of max clique that was found.  
 6.Host Computer receives the data and updates the length of max clique if there was a clique that bigger
 then maximal clique it updates maximal clique variable.  
-
